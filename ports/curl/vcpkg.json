@@ -34,7 +34,14 @@
     "gnutls": {
       "description": "TLS support (gnutls)",
       "dependencies": [
-        "libgnutls"
+        {
+          "name": "libgnutls",
+          "platform": "!windows | mingw"
+        },
+        {
+          "name": "shiftmedia-libgnutls",
+          "platform": "windows & !mingw"
+        }
       ]
     },
     "gsasl": {
